@@ -15,200 +15,194 @@
 <link rel="alternate icon" href="/favicon.svg">
 <meta name="theme-color" content="#3B1670">
 <meta name="viewport" content="width=device-width,initial-scale=1">
-<title>Features: AI DLP, Multi-Model Access and Audit Logs | SecureAI Gateway</title>
-<meta name="description" content="Real-time AI data loss prevention, Claude + GPT-4o + local models in one interface, and full audit logging. Everything IT needs to govern AI.">
+<title>From ticket to client update | SecureAI Gateway</title>
+<meta name="description" content="Follow a sample support request through SecureAI Gateway. The pilot uses synthetic text only. Attachments are disabled.">
+
 <meta name="robots" content="index, follow, max-image-preview:large">
+<meta name="author" content="Aventrix Technologies">
 <link rel="canonical" href="https://aventrixtechnologies.com/features">
+
+<!-- Open Graph -->
 <meta property="og:type" content="website">
 <meta property="og:site_name" content="SecureAI Gateway">
-<meta property="og:title" content="SecureAI Gateway Features: DLP, Multi-Model AI and Compliance">
-<meta property="og:description" content="Real-time AI data loss prevention, Claude + GPT-4o + local models in one interface, and full audit logging. Everything IT needs to govern AI.">
+<meta property="og:title" content="From ticket to client update">
+<meta property="og:description" content="Follow a sample support request through SecureAI Gateway. The pilot uses synthetic text only. Attachments are disabled.">
 <meta property="og:url" content="https://aventrixtechnologies.com/features">
 <meta property="og:image" content="https://aventrixtechnologies.com/images/secureai-logo-email.png">
+<meta property="og:locale" content="en_US">
+
+<!-- Twitter -->
 <meta name="twitter:card" content="summary_large_image">
-<meta name="twitter:title" content="SecureAI Gateway Features: DLP, Multi-Model AI and Compliance">
-<meta name="twitter:description" content="Real-time AI data loss prevention, Claude + GPT-4o + local models in one interface, and full audit logging. Everything IT needs to govern AI.">
+<meta name="twitter:title" content="From ticket to client update">
+<meta name="twitter:description" content="Follow a sample support request through SecureAI Gateway. The pilot uses synthetic text only. Attachments are disabled.">
 <meta name="twitter:image" content="https://aventrixtechnologies.com/images/secureai-logo-email.png">
-<script type="application/ld+json">
-{
-  "@context": "https://schema.org",
-  "@type": "WebPage",
-  "name": "SecureAI Gateway Features",
-  "url": "https://aventrixtechnologies.com/features",
-  "description": "AI DLP, multi-model access, and audit logging features of SecureAI Gateway.",
-  "isPartOf": { "@type": "WebSite", "name": "SecureAI Gateway", "url": "https://aventrixtechnologies.com/" }
-}
-</script>
+
+<!-- Structured Data: Organization + SoftwareApplication -->
+
+
 <link rel="preconnect" href="https://fonts.googleapis.com">
 <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
 <link href="https://fonts.googleapis.com/css2?family=Space+Grotesk:wght@400;500;600;700&family=Inter:wght@400;500;600&family=JetBrains+Mono:wght@400;500&display=swap" rel="stylesheet">
 <link rel="stylesheet" href="style.css">
 <style>
-.page-hero { padding: 80px 0 40px; text-align: center; }
-.page-hero h1 { margin: 22px auto 18px; max-width: 14ch; }
-.page-hero .lead { margin: 0 auto; }
+/* ---------- Home-specific ---------- */
+.hero { padding: 80px 0 60px; position: relative; }
+.hero-grid { display: grid; grid-template-columns: 1.05fr 0.95fr; gap: 48px; align-items: center; }
+.hero h1 { margin: 22px 0 20px; }
+.hero .lead { margin-bottom: 32px; }
+.hero-cta { display: flex; gap: 14px; flex-wrap: wrap; }
+.hero-trust { display: flex; flex-wrap: wrap; gap: 18px 26px; margin-top: 34px; }
+.hero-trust span { font-family: var(--font-mono); font-size: 12.5px; color: var(--muted); display: flex; align-items: center; gap: 8px; }
+.hero-trust span::before { content: "▸"; color: var(--cyan); }
 
-.feature-block { display: grid; grid-template-columns: 1fr 1fr; gap: 48px; align-items: center; margin-bottom: 28px; }
-.feature-block.flip .copy { order: 2; }
-.feature-block h2 { font-size: clamp(1.6rem,3vw,2.3rem); margin: 14px 0 14px; }
-.feature-block p.lead { margin-bottom: 24px; }
-.chip-cols { display: grid; grid-template-columns: 1fr 1fr; gap: 24px; }
-.chip-cols h4 { font-family: var(--font-mono); font-size: 12px; text-transform: uppercase; letter-spacing: .1em; color: var(--cyan); margin-bottom: 12px; }
-.chip-cols li { list-style: none; color: var(--muted); font-size: 14px; padding: 4px 0; }
-.chip-cols li::before { content: "✓ "; color: var(--cyan); }
+/* terminal */
+.term {
+  background: linear-gradient(180deg, #0C0C16, #090910);
+  border: 1px solid var(--line);
+  border-radius: 16px;
+  overflow: hidden;
+  box-shadow: 0 30px 70px rgba(0,0,0,0.55), 0 0 50px rgba(124,58,237,0.12);
+}
+.term-bar { display: flex; align-items: center; gap: 8px; padding: 12px 16px; border-bottom: 1px solid var(--line); background: rgba(255,255,255,0.02); }
+.term-bar .dot { width: 11px; height: 11px; border-radius: 50%; }
+.term-bar .dot.r { background: #ff5f57; } .term-bar .dot.y { background: #febc2e; } .term-bar .dot.g { background: #28c840; }
+.term-bar .title { font-family: var(--font-mono); font-size: 12px; color: var(--muted); margin-left: 8px; }
+.term-bar .live { margin-left: auto; font-family: var(--font-mono); font-size: 11px; color: var(--cyan); display: flex; align-items: center; gap: 6px; }
+.term-bar .live::before { content:""; width:7px;height:7px;border-radius:50%;background:var(--cyan); box-shadow: var(--glow-cyan); animation: pulse 1.4s infinite; }
+.term-body { padding: 16px; min-height: 340px; display: flex; flex-direction: column; gap: 10px; }
+.term-row {
+  border: 1px solid var(--line);
+  border-left: 3px solid var(--muted-2);
+  border-radius: 10px;
+  padding: 12px 14px;
+  background: rgba(255,255,255,0.015);
+  opacity: 0; transform: translateY(-10px);
+  transition: opacity .4s, transform .4s;
+}
+.term-row.show { opacity: 1; transform: none; }
+.term-row.blocked { border-left-color: var(--red); }
+.term-row.allowed { border-left-color: var(--cyan); }
+.term-meta { display: flex; gap: 10px; font-family: var(--font-mono); font-size: 11px; color: var(--muted-2); margin-bottom: 6px; }
+.term-user { color: var(--violet-lt); }
+.term-text { font-size: 13.5px; color: var(--text); margin-bottom: 8px; }
+.term-verdict { font-family: var(--font-mono); font-size: 11.5px; }
+.v-block { color: var(--red); }
+.v-ok { color: var(--cyan); }
 
-/* visual panels */
-.panel { background: linear-gradient(180deg,#0C0C16,#090910); border: 1px solid var(--line); border-radius: 16px; overflow: hidden; box-shadow: 0 24px 60px rgba(0,0,0,0.5); }
-.panel-bar { padding: 11px 16px; border-bottom: 1px solid var(--line); font-family: var(--font-mono); font-size: 12px; color: var(--muted); display:flex; align-items:center; gap:8px; }
-.panel-bar::before { content:""; width:8px;height:8px;border-radius:50%;background:var(--cyan);box-shadow:var(--glow-cyan); }
-.panel-body { padding: 16px; }
-.scan-line { border:1px solid var(--line); border-radius:10px; padding:12px 14px; margin-bottom:10px; font-size:13px; }
-.scan-line.bad { border-left:3px solid var(--red); background:rgba(255,77,109,0.05); }
-.scan-line.good { border-left:3px solid var(--cyan); background:rgba(0,229,199,0.04); }
-.scan-line .verdict { font-family:var(--font-mono); font-size:11px; margin-top:8px; }
-.scan-line.bad .verdict { color:var(--red); } .scan-line.good .verdict { color:var(--cyan); }
+/* stats strip */
+.stats { display: grid; grid-template-columns: repeat(3,1fr); gap: 22px; }
+.stat { text-align: center; padding: 36px 20px; }
+.stat .num { font-family: var(--font-display); font-weight: 700; font-size: clamp(2.4rem,5vw,3.6rem); line-height: 1; }
+.stat .num.red { color: var(--red); }
+.stat .num.cyan { color: var(--cyan); }
+.stat .num.violet { color: var(--violet-lt); }
+.stat .lbl { color: var(--muted); margin-top: 12px; font-size: 14px; }
 
-.model-row { display:flex; justify-content:space-between; align-items:center; padding:13px 14px; border:1px solid var(--line); border-radius:10px; margin-bottom:9px; font-size:13.5px; }
-.model-row .badge { font-family:var(--font-mono); font-size:11px; padding:3px 9px; border-radius:6px; }
-.badge.free { background:rgba(0,229,199,0.12); color:var(--cyan); border:1px solid rgba(0,229,199,0.3); }
-.badge.paid { background:rgba(124,58,237,0.12); color:var(--violet-lt); border:1px solid rgba(124,58,237,0.3); }
+/* risk rows */
+.risk { display: grid; grid-template-columns: 1fr auto 1fr; gap: 20px; align-items: center; margin-bottom: 18px; }
+.risk .danger, .risk .safe { border-radius: var(--radius); padding: 22px; border: 1px solid var(--line); }
+.risk .danger { background: rgba(255,77,109,0.06); border-color: rgba(255,77,109,0.25); }
+.risk .safe { background: rgba(0,229,199,0.05); border-color: rgba(0,229,199,0.25); }
+.risk .tag { font-family: var(--font-mono); font-size: 11px; text-transform: uppercase; letter-spacing: .1em; margin-bottom: 8px; display: block; }
+.risk .danger .tag { color: var(--red); } .risk .safe .tag { color: var(--cyan); }
+.risk p { font-size: 14px; color: var(--muted); }
+.risk .arrow { font-size: 22px; color: var(--violet-lt); }
 
-.comp-grid { display:flex; flex-wrap:wrap; gap:10px; }
-.comp-grid span { font-family:var(--font-mono); font-size:12px; padding:8px 14px; border:1px solid var(--line); border-radius:100px; color:var(--muted); background:rgba(255,255,255,0.02); }
+/* process */
+.steps { display: grid; grid-template-columns: repeat(3,1fr); gap: 20px; }
+.step { position: relative; padding: 28px; border: 1px solid var(--line); border-radius: var(--radius); background: var(--panel); transition: border-color .3s, transform .3s; }
+.step:hover { border-color: rgba(0,229,199,0.4); transform: translateY(-4px); }
+.step .n { font-family: var(--font-mono); font-size: 13px; color: var(--cyan); border: 1px solid rgba(0,229,199,0.3); border-radius: 8px; width: 38px; height: 38px; display: grid; place-items: center; margin-bottom: 16px; }
+.step h3 { font-size: 1.05rem; margin-bottom: 8px; }
+.step p { color: var(--muted); font-size: 14px; }
 
-.audit-row { display:flex; justify-content:space-between; padding:11px 14px; border-bottom:1px solid var(--line); font-family:var(--font-mono); font-size:12px; }
-.audit-row .ok { color:var(--cyan); } .audit-row .no { color:var(--red); }
+.cta-band { text-align: center; background: linear-gradient(135deg, rgba(124,58,237,0.12), rgba(0,229,199,0.08)); border: 1px solid rgba(124,58,237,0.3); border-radius: 24px; padding: 64px 32px; }
+.cta-band h2 { margin-bottom: 14px; }
+.cta-band .lead { margin: 0 auto 28px; }
+.cta-band .row { display: flex; gap: 14px; justify-content: center; flex-wrap: wrap; }
+.cta-band .meta { margin-top: 22px; font-family: var(--font-mono); font-size: 12px; color: var(--muted); }
 
-@media (max-width: 880px){ .feature-block, .feature-block.flip .copy { grid-template-columns:1fr; order:0; } .chip-cols{ grid-template-columns:1fr 1fr; } }
+@media (max-width: 880px) {
+  .hero-grid { grid-template-columns: 1fr; }
+  .stats { grid-template-columns: 1fr; }
+  .steps { grid-template-columns: 1fr; }
+  .risk { grid-template-columns: 1fr; }
+  .risk .arrow { transform: rotate(90deg); }
+  .hero-trust { gap: 12px 18px; }
+  .hero-trust span { font-size: 11.5px; }
+}
 </style>
 </head>
 <body>
 <canvas id="particles"></canvas>
 
-<nav class="nav"><div class="nav-inner">
-  <a href="index.html" class="brand"><span class="mark">🛡️</span> SecureAI <span class="by">Gateway</span></a>
-  <div class="nav-links">
-    <a href="features.html">Features</a><a href="pricing.html">Pricing</a><a href="security.html">Security</a>
-    <a href="blog.html">Blog</a><a href="contact.html">Contact</a>
-    <a href="contact.html" class="btn btn-primary">Start Free Trial</a>
-  </div>
-  <button class="nav-toggle" aria-label="Menu">☰</button>
-</div></nav>
-
-<header class="page-hero wrap">
-  <span class="eyebrow reveal in">Core Features</span>
-  <h1 class="reveal in">Everything your IT team needs to <span class="grad-text">govern AI.</span></h1>
-  <p class="lead reveal in d1">Built for companies that handle sensitive data and can't afford to compromise on security.</p>
-</header>
-
-<!-- DLP -->
-<section style="padding-top:40px;">
-  <div class="wrap">
-    <div class="feature-block">
-      <div class="copy reveal">
-        <span class="eyebrow">Data Loss Prevention</span>
-        <h2>Stop data leaks before they happen. Automatically.</h2>
-        <p class="lead">Powered by Microsoft Presidio, the same engine used by major enterprises. Scans every prompt in real time before anything reaches an AI provider.</p>
-        <div class="chip-cols">
-          <div><h4>Financial Data</h4><ul><li>Credit card numbers</li><li>Bank account numbers</li><li>UPI transaction IDs</li><li>PAN card numbers</li><li>Salary & payroll data</li></ul></div>
-          <div><h4>Personal Data</h4><ul><li>Aadhaar card numbers</li><li>Passport numbers</li><li>Phone numbers</li><li>Email addresses</li><li>Custom keywords + regex</li></ul></div>
-        </div>
-      </div>
-      <div class="reveal d2">
-        <div class="panel">
-          <div class="panel-bar">DLP Engine · live scanning</div>
-          <div class="panel-body">
-            <div class="scan-line bad">Please analyze feedback. Customer Aadhaar: 4567 8901 2345 reported issues…<div class="verdict">⛔ BLOCKED · Aadhaar Number · logged · admin notified</div></div>
-            <div class="scan-line good">Summarize this quarterly report and highlight key growth metrics for Q3.<div class="verdict">✅ ALLOWED · no sensitive data · forwarded to Claude</div></div>
-          </div>
-        </div>
-      </div>
+<!-- NAV -->
+<nav class="nav">
+  <div class="nav-inner">
+    <a href="index.html" class="brand"><span class="mark">🛡️</span> SecureAI <span class="by">Gateway</span></a>
+    <div class="nav-links">
+      <a href="features.html">Features</a>
+      <a href="pricing.html">Pricing</a>
+      <a href="security.html">Security</a>
+      <a href="blog.html">Blog</a>
+      <a href="contact.html">Contact</a>
+      <a href="contact.html" class="btn btn-primary">Request a pilot</a>
     </div>
+    <button class="nav-toggle" aria-label="Menu">☰</button>
   </div>
-</section>
-
-<!-- MULTI MODEL -->
-<section style="padding-top:0;">
-  <div class="wrap">
-    <div class="feature-block flip">
-      <div class="copy reveal">
-        <span class="eyebrow">Multi-Model AI</span>
-        <h2>One platform. Every AI model.</h2>
-        <p class="lead">Stop paying for separate ChatGPT and Claude subscriptions. All models in one secure interface, including free local models that never touch the cloud.</p>
-      </div>
-      <div class="reveal d2">
-        <div class="panel">
-          <div class="panel-bar">model catalog</div>
-          <div class="panel-body">
-            <div class="model-row"><span>Claude Sonnet 4.6 · documents, analysis, reasoning</span><span class="badge paid">Paid API</span></div>
-            <div class="model-row"><span>GPT-4o · general tasks, creative work</span><span class="badge paid">Paid API</span></div>
-            <div class="model-row"><span>Llama 3.2 · sensitive queries, high volume</span><span class="badge free">FREE · Local</span></div>
-            <div class="model-row"><span>Mistral · multilingual, alternative local</span><span class="badge free">FREE · Local</span></div>
-          </div>
-        </div>
-      </div>
-    </div>
-  </div>
-</section>
-
-<!-- COMPLIANCE -->
-<section style="padding-top:0;">
-  <div class="wrap">
-    <div class="feature-block">
-      <div class="copy reveal">
-        <span class="eyebrow">Compliance & Audit</span>
-        <h2>Built for compliance from day one.</h2>
-        <p class="lead">Every AI interaction logged automatically. CSV export for auditor review. Prove compliance with HIPAA, GDPR, the DPDP Act, and SOC 2. Right out of the box.</p>
-        <div class="comp-grid">
-          <span>🏥 HIPAA Ready</span><span>🇪🇺 GDPR Compliant</span><span>🇮🇳 DPDP Act</span>
-          <span>🔐 SOC 2 Ready</span><span>💳 PCI-DSS</span><span>📋 ISO 27001</span>
-        </div>
-      </div>
-      <div class="reveal d2">
-        <div class="panel">
-          <div class="panel-bar">audit log · real time</div>
-          <div class="panel-body">
-            <div class="audit-row"><span>priya.s · Claude</span><span class="ok">ALLOWED · 2m ago</span></div>
-            <div class="audit-row"><span>raj.m · GPT-4o</span><span class="no">BLOCKED · 5m ago</span></div>
-            <div class="audit-row"><span>dev.k · Llama</span><span class="ok">ALLOWED · 12m ago</span></div>
-            <div class="audit-row" style="border-bottom:0;"><span>hr.team · GPT-4o</span><span class="no">BLOCKED · 18m ago</span></div>
-            <div style="margin-top:14px;"><a href="contact.html" class="btn btn-ghost" style="width:100%;justify-content:center;">📥 Export to CSV for auditors →</a></div>
-          </div>
-        </div>
-      </div>
-    </div>
-  </div>
-</section>
-
-<!-- CTA -->
-<section>
-  <div class="wrap">
-    <div class="cta-band reveal" style="text-align:center;background:linear-gradient(135deg,rgba(124,58,237,0.12),rgba(0,229,199,0.08));border:1px solid rgba(124,58,237,0.3);border-radius:24px;padding:64px 32px;">
-      <h2>Ready to see it in action?</h2>
-      <p class="lead" style="margin:14px auto 28px;">Start your free 7-day trial. No credit card. Live in 20 minutes.</p>
-      <div style="display:flex;gap:14px;justify-content:center;flex-wrap:wrap;">
-        <a href="contact.html" class="btn btn-primary">Start Free Trial →</a>
-        <a href="https://calendly.com/aventrixtechnologies-info" class="btn btn-cyan">📅 Book a Demo</a>
-      </div>
-    </div>
-  </div>
-</section>
-
+</nav>
+<main>
+<header class="hero wrap"><div class="hero-grid">
+<div><span class="eyebrow">Product walkthrough</span>
+<h1>From ticket to client update</h1><p class="lead">Follow a sample support request through SecureAI Gateway. The pilot uses synthetic text only. Attachments are disabled.</p>
+<div class="hero-cta"><a href="contact.html" class="btn btn-primary">Request a pilot →</a>
+<a href="pricing.html" class="btn btn-ghost">See pricing</a></div>
+<div class="hero-trust"><span>7 days free</span><span>5 pilot users</span><span>Text only</span></div></div>
+<div class="term" style="padding:26px;min-width:0;overflow-wrap:anywhere">
+<span class="eyebrow">Illustrative policy check</span>
+<h3 style="margin:18px 0">Support ticket · 1042</h3>
+<p id="sample">Draft an update for alex@example.org about the delayed import.</p>
+<p id="decision" aria-live="polite" style="margin:20px 0;color:#ffadab">Blocked · Email address detected</p>
+<button class="btn btn-ghost" id="toggle" type="button">Remove email address</button>
+<p style="margin-top:20px;font-size:13px;color:var(--muted)">This example runs in your browser. No prompt is submitted.</p>
+</div></div></header>
+<section class="wrap" style="padding-bottom:72px"><div class="grid grid-3">
+<article class="card"><h3>01 · Choose a model</h3><p>IT selects which models the team can use. The gateway checks the requested model against the active policy.</p></article>
+<article class="card"><h3>02 · Inspect chat text</h3><p>Configured detection rules and blocked keywords can stop a request before it reaches the model. A blocked request must be edited and resubmitted.</p></article>
+<article class="card"><h3>03 · Review activity</h3><p>IT can review the user, model, time and block reason. Successful calls also record token counts to help estimate usage.</p></article></div><div class="card" style="margin-top:28px"><h2>Bring one workflow to a 20-minute demo</h2>
+<p style="margin:12px 0 22px">Jayraj Barad, founder of Aventrix Technologies, will walk through a sample policy and its audit trail. Please leave real customer data out of the demo.</p>
+<a class="btn btn-primary" href="contact.html#contactForm">Request a demo →</a></div></section></main>
+<script>
+const toggle = document.getElementById('toggle');
+const sample = document.getElementById('sample');
+const decision = document.getElementById('decision');
+const original = sample.textContent;
+let clean = false;
+toggle.onclick = () => {
+  clean = !clean;
+  sample.textContent = clean ? original.replace('alex@example.org', 'the client') : original;
+  decision.textContent = clean ? 'Allowed · No email address in this example' : 'Blocked · Email address detected';
+  decision.style.color = clean ? 'var(--cyan)' : '#ffadab';
+  toggle.textContent = clean ? 'Restore email address' : 'Remove email address';
+};
+</script>
 <footer class="footer">
   <div class="wrap footer-grid">
     <div>
       <a href="index.html" class="brand"><span class="mark">🛡️</span> SecureAI <span class="by">Gateway</span></a>
-      <p class="tagline">Enterprise AI governance platform.</p>
+      <p class="tagline">Enterprise AI governance platform for companies that can't afford to compromise on data security.</p>
       <p class="sig">AI. Secured. Governed.</p>
+      <p class="tagline" style="margin-top:6px;">By Aventrix Technologies · Ahmedabad, India</p>
     </div>
     <div><h4>Product</h4><a href="features.html">Features</a><a href="pricing.html">Pricing</a><a href="security.html">Security</a><a href="blog.html">Blog</a></div>
-    <div><h4>Company</h4><a href="contact.html">About</a><a href="contact.html">Contact</a><a href="https://calendly.com/aventrixtechnologies-info">Book a Demo</a></div>
+    <div><h4>Company</h4><a href="contact.html">About</a><a href="contact.html">Contact</a><a href="contact.html">Guided pilot</a><a href="https://calendly.com/aventrixtechnologies-info">Book a Demo</a></div>
     <div><h4>Contact</h4><a href="mailto:info@aventrixtechnologies.com">info@aventrixtechnologies.com</a><a href="https://wa.me/919104277272">WhatsApp</a></div>
   </div>
   <div class="footer-bottom"><span>© 2026 Aventrix Technologies</span><span>Privacy · Terms</span></div>
 </footer>
 
 <a href="https://wa.me/919104277272?text=Hi!%20I'd%20like%20to%20know%20more%20about%20SecureAI%20Gateway." class="wa-float" aria-label="WhatsApp">💬</a>
+
 <script src="app.js"></script>
 </body>
 </html>

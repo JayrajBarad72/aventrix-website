@@ -15,19 +15,19 @@
 <link rel="alternate icon" href="/favicon.svg">
 <meta name="theme-color" content="#3B1670">
 <meta name="viewport" content="width=device-width,initial-scale=1">
-<title>Contact and Free Trial: SecureAI Gateway | Aventrix Technologies</title>
-<meta name="description" content="Talk to the SecureAI Gateway team about a free trial, demo, or pricing quote. Based in Ahmedabad, India. We respond within 24 business hours.">
+<title>Contact and Guided pilot: SecureAI Gateway | Aventrix Technologies</title>
+<meta name="description" content="Talk to the SecureAI Gateway team about a guided pilot, demo, or pricing quote. Based in Ahmedabad, India. We respond within 24 business hours.">
 <meta name="robots" content="index, follow, max-image-preview:large">
 <link rel="canonical" href="https://aventrixtechnologies.com/contact">
 <meta property="og:type" content="website">
 <meta property="og:site_name" content="SecureAI Gateway">
-<meta property="og:title" content="Contact SecureAI Gateway: Start Your Free Trial">
-<meta property="og:description" content="Talk to the SecureAI Gateway team about a free trial, demo, or pricing quote. Based in Ahmedabad, India. We respond within 24 business hours.">
+<meta property="og:title" content="Contact SecureAI Gateway: Request a pilot">
+<meta property="og:description" content="Talk to the SecureAI Gateway team about a guided pilot, demo, or pricing quote. Based in Ahmedabad, India. We respond within 24 business hours.">
 <meta property="og:url" content="https://aventrixtechnologies.com/contact">
 <meta property="og:image" content="https://aventrixtechnologies.com/images/secureai-logo-email.png">
 <meta name="twitter:card" content="summary_large_image">
-<meta name="twitter:title" content="Contact SecureAI Gateway: Start Your Free Trial">
-<meta name="twitter:description" content="Talk to the SecureAI Gateway team about a free trial, demo, or pricing quote. Based in Ahmedabad, India. We respond within 24 business hours.">
+<meta name="twitter:title" content="Contact SecureAI Gateway: Request a pilot">
+<meta name="twitter:description" content="Talk to the SecureAI Gateway team about a guided pilot, demo, or pricing quote. Based in Ahmedabad, India. We respond within 24 business hours.">
 <meta name="twitter:image" content="https://aventrixtechnologies.com/images/secureai-logo-email.png">
 <script type="application/ld+json">
 {
@@ -92,7 +92,7 @@
   <div class="nav-links">
     <a href="features.html">Features</a><a href="pricing.html">Pricing</a><a href="security.html">Security</a>
     <a href="blog.html">Blog</a><a href="contact.html">Contact</a>
-    <a href="contact.html" class="btn btn-primary">Start Free Trial</a>
+    <a href="contact.html" class="btn btn-primary">Request a pilot</a>
   </div>
   <button class="nav-toggle" aria-label="Menu">☰</button>
 </div></nav>
@@ -102,7 +102,7 @@
     <div class="reveal in">
       <span class="eyebrow">Get in Touch</span>
       <h1>Let's secure your company's <span class="grad-text">AI usage.</span></h1>
-      <p class="lead">Talk to our team about a free trial, product demo, or pricing quote. We respond within 24 business hours.</p>
+      <p class="lead">Talk to our team about a guided pilot, product demo, or pricing quote. We respond within 24 business hours.</p>
       <div class="contact-info">
         <a href="mailto:info@aventrixtechnologies.com"><span class="ic">✉️</span> info@aventrixtechnologies.com</a>
         <a href="https://wa.me/919104277272"><span class="ic">💬</span> WhatsApp: +91 9104277272</a>
@@ -113,15 +113,15 @@
         <h4>What happens next</h4>
         <div class="step-row"><span class="num">1</span> We review your message within a few hours</div>
         <div class="step-row"><span class="num">2</span> Schedule a 20-minute discovery call</div>
-        <div class="step-row"><span class="num">3</span> We set up your free 7-day trial</div>
-        <div class="step-row"><span class="num">4</span> Your team is live with SecureAI in 20 minutes</div>
+        <div class="step-row"><span class="num">3</span> Test a sample workflow with up to five users</div>
+        <div class="step-row"><span class="num">4</span> Review results and decide whether to continue</div>
       </div>
       <a href="https://calendly.com/aventrixtechnologies-info" class="btn btn-cyan" style="margin-top:20px;">📅 Or book a demo directly →</a>
     </div>
 
     <div class="form-card reveal in d1">
-      <h2>Start your free trial</h2>
-      <p class="sub">No credit card required · 7-day full access · Cancel anytime</p>
+      <h2>Request a demo or pilot</h2>
+      <p class="sub">7 days free · Synthetic text only · No card required</p>
       <div id="contactForm">
         <div class="field-row">
           <div class="field"><label>Full Name <span class="req">*</span></label><input id="f-name" type="text" placeholder="Rajesh Sharma" required></div>
@@ -138,7 +138,7 @@
         <div class="field">
           <label>I'm interested in</label>
           <div class="interests">
-            <label><input type="checkbox" class="f-interest" value="Free Trial"><span>Free Trial</span></label>
+            <label><input type="checkbox" class="f-interest" value="Guided pilot"><span>Guided pilot</span></label>
             <label><input type="checkbox" class="f-interest" value="Product Demo"><span>Product Demo</span></label>
             <label><input type="checkbox" class="f-interest" value="Pricing Quote"><span>Pricing Quote</span></label>
             <label><input type="checkbox" class="f-interest" value="Partnership"><span>Partnership</span></label>
@@ -146,7 +146,7 @@
         </div>
         <div class="field"><label>Message</label><textarea id="f-message" placeholder="Tell us about your company's AI usage situation and what you're looking to secure…"></textarea></div>
         <button class="btn btn-primary submit-btn" id="f-submit">Send Message →</button>
-        <div class="form-msg" id="f-result"></div>
+        <div class="form-msg" id="f-result" role="status"></div>
         <p class="form-note">We respond within 24 business hours. No spam, ever.</p>
       </div>
     </div>
@@ -177,7 +177,7 @@ document.getElementById('f-submit').addEventListener('click', async () => {
   const name = document.getElementById('f-name').value.trim();
   const company = document.getElementById('f-company').value.trim();
   const email = document.getElementById('f-email').value.trim();
-  if (!name || !company || !email) {
+  if (!name || !company || !email || !document.getElementById('f-email').checkValidity()) {
     result.className = 'form-msg err'; result.textContent = 'Please fill in your name, company, and email.';
     return;
   }
@@ -190,18 +190,27 @@ document.getElementById('f-submit').addEventListener('click', async () => {
     interest: interests,
     message: document.getElementById('f-message').value.trim()
   };
+  btn.disabled = true;
+  result.textContent = '';
+  const controller = new AbortController();
+  const timer = setTimeout(() => controller.abort(), 45000);
   btn.textContent = 'Sending…'; btn.style.opacity = '0.7';
   try {
     const r = await fetch(`${API}/api/contact`, {
-      method: 'POST', headers: {'Content-Type':'application/json'}, body: JSON.stringify(payload)
+      signal: controller.signal, method: 'POST', headers: {'Content-Type':'application/json'}, body: JSON.stringify(payload)
     });
+    if (!r.ok) throw new Error('Submission failed');
     const d = await r.json();
+    if (d.saved !== true) throw new Error('Save unconfirmed');
     result.className = 'form-msg ok';
     result.textContent = d.message || 'Thank you! We will contact you within 24 hours.';
     document.querySelectorAll('#contactForm input, #contactForm select, #contactForm textarea').forEach(el => { if(el.type==='checkbox') el.checked=false; else el.value=''; });
   } catch (e) {
-    result.className = 'form-msg ok';
-    result.textContent = 'Thank you! We will contact you within 24 hours.';
+    result.className = 'form-msg err';
+    result.textContent = 'We could not confirm receipt. Your details are still here. Retry or email info@aventrixtechnologies.com.';
+  } finally {
+    clearTimeout(timer);
+    btn.disabled = false;
   }
   btn.textContent = 'Send Message →'; btn.style.opacity = '1';
 });
